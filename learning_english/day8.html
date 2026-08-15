@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اليوم 8 - EL PROFESSOR</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}:root{--bg-primary:#0f0e17;--bg-secondary:#1a1a2e;--bg-card:#16213e;--text-primary:#fffffe;--text-secondary:#a7a9be;--accent:#ff8906;--accent-hover:#f25f4c;--gradient:linear-gradient(135deg,#ff8906,#f25f4c);--shadow:0 8px 32px rgba(255,137,6,0.15);--radius:16px;--transition:all 0.3s cubic-bezier(0.4,0,0.2,1)}html{scroll-behavior:smooth}body{font-family:'Cairo',sans-serif;background:var(--bg-primary);color:var(--text-primary);min-height:100vh;overflow-x:hidden}a{text-decoration:none;color:inherit}.container{max-width:1200px;margin:0 auto;padding:0 20px}.header{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(15,14,23,0.92);backdrop-filter:blur(20px);border-bottom:1px solid rgba(255,137,6,0.1);padding:12px 0;transition:var(--transition)}.header.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.5)}.header .container{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}.logo{display:flex;align-items:center;gap:10px;font-size:clamp(22px,3vw,32px);font-weight:900;color:var(--text-primary)}.logo span{color:var(--accent)}.logo i{font-size:clamp(28px,3vw,38px);color:var(--accent)}.nav-links{display:flex;align-items:center;gap:8px;list-style:none;flex-wrap:wrap}.nav-links a{padding:8px 16px;border-radius:10px;font-size:clamp(14px,1.2vw,18px);font-weight:600;color:var(--text-secondary);transition:var(--transition)}.nav-links a:hover{color:var(--accent);background:rgba(255,137,6,0.1)}.nav-actions{display:flex;align-items:center;gap:12px}.nav-actions i{font-size:clamp(22px,2vw,28px);color:var(--text-secondary);cursor:pointer;transition:var(--transition);padding:6px;border-radius:10px}.nav-actions i:hover{color:var(--accent);background:rgba(255,137,6,0.1)}.menu-toggle{display:none;font-size:30px;color:var(--text-primary);cursor:pointer;padding:5px}.sidebar{position:fixed;top:0;right:-320px;width:300px;height:100vh;background:var(--bg-secondary);z-index:2000;padding:30px 20px;transition:var(--transition);overflow-y:auto;box-shadow:-10px 0 40px rgba(0,0,0,0.5)}.sidebar.open{right:0}.sidebar-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:1999;opacity:0;visibility:hidden;transition:var(--transition)}.sidebar-overlay.open{opacity:1;visibility:visible}.sidebar .close-btn{font-size:32px;color:var(--text-secondary);cursor:pointer;margin-bottom:20px;display:block;text-align:left}.sidebar .close-btn:hover{color:var(--accent)}.sidebar ul{list-style:none}.sidebar ul li{margin-bottom:4px}.sidebar ul li a{display:block;padding:12px 16px;border-radius:10px;color:var(--text-secondary);font-weight:600;transition:var(--transition)}.sidebar ul li a:hover{background:rgba(255,137,6,0.08);color:var(--accent)}.lesson-header{padding:120px 0 40px;text-align:center}.lesson-header h1{font-size:clamp(32px,4vw,48px);font-weight:900}.lesson-header h1 span{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}.lesson-header .meta{color:var(--text-secondary);font-size:clamp(14px,1.2vw,18px);margin-top:8px}.lesson-content{max-width:900px;margin:0 auto;padding-bottom:60px}.lesson-section{background:var(--bg-card);border-radius:var(--radius);padding:30px;margin-bottom:24px;border:1px solid rgba(255,255,255,0.04)}.lesson-section h2{font-size:clamp(22px,2vw,28px);margin-bottom:16px;display:flex;align-items:center;gap:12px}.lesson-section h2 span{color:var(--accent)}.lesson-section video{width:100%;border-radius:12px;background:#000;max-height:500px;object-fit:cover}.lesson-section .video-link{margin-top:12px;color:var(--text-secondary)}.lesson-section .video-link a{color:var(--accent);transition:var(--transition)}.lesson-section .video-link a:hover{color:var(--accent-hover)}.lesson-section ul{list-style:none;padding:0}.lesson-section ul li{padding:12px 16px;border-bottom:1px solid rgba(255,255,255,0.04);display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;transition:var(--transition);border-radius:8px}.lesson-section ul li:hover{background:rgba(255,137,6,0.04)}.lesson-section ul li:last-child{border-bottom:none}.lesson-section ul li .num{color:var(--accent);font-weight:700;min-width:30px}.lesson-section ul li .eng{color:var(--text-primary);font-weight:600}.lesson-section ul li .arrow{color:var(--text-secondary)}.lesson-section ul li .ar{color:var(--text-secondary)}.lesson-section .sub-title{color:var(--accent);font-size:clamp(18px,1.5vw,24px);font-weight:700;margin:20px 0 12px}.song-title{font-weight:700;font-size:clamp(18px,1.5vw,24px);margin:12px 0;color:var(--accent)}.lesson-nav{display:flex;justify-content:space-between;gap:16px;margin-top:40px;flex-wrap:wrap}.lesson-nav a{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:50px;font-weight:700;transition:var(--transition);font-size:clamp(14px,1vw,18px)}.lesson-nav .prev{background:rgba(255,255,255,0.04);color:var(--text-secondary)}.lesson-nav .prev:hover{background:rgba(255,255,255,0.08);color:var(--text-primary)}.lesson-nav .next{background:var(--gradient);color:#fff;box-shadow:0 4px 20px rgba(255,137,6,0.3)}.lesson-nav .next:hover{transform:translateX(-4px);box-shadow:0 8px 40px rgba(255,137,6,0.4)}.lesson-nav .home{background:rgba(255,255,255,0.04);color:var(--text-secondary)}.lesson-nav .home:hover{background:rgba(255,255,255,0.08);color:var(--text-primary)}.footer{padding:40px 0;border-top:1px solid rgba(255,255,255,0.04);text-align:center;color:var(--text-secondary);font-size:14px}.footer span{color:var(--accent)}@media(max-width:768px){.nav-links{display:none}.menu-toggle{display:block}.lesson-section{padding:20px 16px}.lesson-nav{flex-direction:column}.lesson-nav a{justify-content:center}.sidebar{width:280px;right:-300px}}@media(max-width:480px){.lesson-header{padding:100px 0 30px}.lesson-section ul li{padding:10px 12px;flex-direction:column;gap:4px}.lesson-section ul li .num{min-width:unset}}::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:var(--bg-primary)}::-webkit-scrollbar-thumb{background:var(--accent);border-radius:10px}::-webkit-scrollbar-thumb:hover{background:var(--accent-hover)}
+    </style>
+</head>
+<body>
+
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo"><i class='bx bx-glasses'></i><span>EL PROFESSOR</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="index.html#levels">المستويات</a></li>
+                <li><a href="index.html#days">الدروس</a></li>
+            </ul>
+            <div class="nav-actions">
+                <i class='bx bx-moon' id="themeToggle"></i>
+                <div class="menu-toggle" id="menuToggle"><i class='bx bx-menu'></i></div>
+            </div>
+        </div>
+    </header>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <div class="sidebar" id="sidebar">
+        <div class="close-btn" id="sidebarClose"><i class='bx bx-x'></i></div>
+        <ul>
+            <li><a href="index.html">🏠 الرئيسية</a></li>
+            <li><a href="day1.html">📚 اليوم 1</a></li>
+            <li><a href="day2.html">📚 اليوم 2</a></li>
+            <li><a href="day3.html">📚 اليوم 3</a></li>
+            <li><a href="day4.html">📚 اليوم 4</a></li>
+            <li><a href="day5.html">📚 اليوم 5</a></li>
+            <li><a href="day6.html">📚 اليوم 6</a></li>
+            <li><a href="day7.html">📚 اليوم 7</a></li>
+            <li><a href="day8.html">📚 اليوم 8</a></li>
+            <li><a href="day9.html">📚 اليوم 9</a></li>
+            <li><a href="day10.html">📚 اليوم 10</a></li>
+            <li><a href="day11.html">📚 اليوم 11</a></li>
+            <li><a href="day12.html">📚 اليوم 12</a></li>
+            <li><a href="day13.html">📚 اليوم 13</a></li>
+            <li><a href="day14.html">📚 اليوم 14</a></li>
+            <li><a href="day15.html">📚 اليوم 15</a></li>
+            <li><a href="day16.html">📚 اليوم 16</a></li>
+            <li><a href="day17.html">📚 اليوم 17</a></li>
+            <li><a href="day18.html">📚 اليوم 18</a></li>
+            <li><a href="day19.html">📚 اليوم 19</a></li>
+            <li><a href="day20.html">📚 اليوم 20</a></li>
+        </ul>
+    </div>
+
+    <div class="lesson-header">
+        <div class="container">
+            <span style="color:var(--accent);font-weight:700;font-size:clamp(14px,1vw,18px);">📖 اليوم 8</span>
+            <h1>عبارات شائعة <span>Common Phrases</span></h1>
+            <p class="meta">🎯 المستوى A2 • عبارات + كلمات</p>
+        </div>
+    </div>
+
+    <section>
+        <div class="container">
+            <div class="lesson-content">
+                <div class="lesson-section">
+                    <h2>🎬 الجزء 1: <span>فيديو</span></h2>
+                    <video controls><source src="videos/8.mp4" type="video/mp4">متصفحك لا يدعم الفيديو</video>
+                    <div class="video-link"><a href="https://www.instagram.com/hussein_englizy" target="_blank"><i class='bx bxl-instagram'></i> للمزيد يرجى المتابعة على انستاغرام</a></div>
+                </div>
+
+                <div class="lesson-section">
+                    <h2>📝 الجزء 2: <span>عبارات شائعة + كلمات</span></h2>
+
+                    <div class="sub-title">📌 القسم الأول: عبارات شائعة</div>
+                    <ul>
+                        <li><span class="num">1</span> <span class="eng">have it your way</span> <span class="arrow">\</span> <span class="ar">إفعل ما يحلو لك</span></li>
+                        <li><span class="num">2</span> <span class="eng">it never crossed my mind</span> <span class="arrow">\</span> <span class="ar">لم تخطر على بالي أبداً</span></li>
+                        <li><span class="num">3</span> <span class="eng">I lose my appetite</span> <span class="arrow">\</span> <span class="ar">لقد فقدت شهيتي</span></li>
+                        <li><span class="num">4</span> <span class="eng">Don't blame me</span> <span class="arrow">\</span> <span class="ar">لا تلُمني</span></li>
+                        <li><span class="num">5</span> <span class="eng">if memory serves</span> <span class="arrow">\</span> <span class="ar">إذا لم تخن الذاكرة</span></li>
+                    </ul>
+
+                    <div class="sub-title">📌 القسم الثاني: كلمات يتغير معناها عند إضافة (s)</div>
+                    <ul>
+                        <li><span class="num">6</span> <span class="eng">Good</span> <span class="arrow">\</span> <span class="ar">Goods (جيد / بضائع)</span></li>
+                        <li><span class="num">7</span> <span class="eng">wood</span> <span class="arrow">\</span> <span class="ar">woods (خشب / غابة)</span></li>
+                        <li><span class="num">8</span> <span class="eng">new</span> <span class="arrow">\</span> <span class="ar">news (جديد / أخبار)</span></li>
+                        <li><span class="num">9</span> <span class="eng">ash</span> <span class="arrow">\</span> <span class="ar">ashes (رماد / آثار)</span></li>
+                        <li><span class="num">10</span> <span class="eng">arm</span> <span class="arrow">\</span> <span class="ar">arms (ذراع / أسلحة)</span></li>
+                    </ul>
+                </div>
+
+                <div class="lesson-section">
+                    <h2>🇺🇸🇬🇧 الجزء 3: <span>American English VS British English</span></h2>
+                    <video controls><source src="AMEvsBRE/8.mp4" type="video/mp4">متصفحك لا يدعم الفيديو</video>
+                </div>
+
+                <div class="lesson-section">
+                    <h2>🎵 الجزء 4: <span>أغنية</span></h2>
+                    <p style="color:var(--text-secondary);">حاول أن تحفظ الأغنية مع الانتباه جيداً لطريقة النطق ومخارج الأحرف</p>
+                    <div class="song-title">🎵 night changes by One Direction</div>
+                    <video controls><source src="songs/8.mp4" type="video/mp4">متصفحك لا يدعم الفيديو</video>
+                </div>
+
+                <div class="lesson-nav">
+                    <a href="day7.html" class="prev"><i class='bx bx-chevron-right'></i> اليوم السابق</a>
+                    <a href="index.html" class="home"><i class='bx bx-home'></i></a>
+                    <a href="day9.html" class="next">اليوم التالي <i class='bx bx-chevron-left'></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer"><div class="container"><p>© 2024 <span>EL PROFESSOR</span> - جميع الحقوق محفوظة</p></div></footer>
+
+    <script>
+        const menuToggle=document.getElementById('menuToggle'),sidebar=document.getElementById('sidebar'),sidebarOverlay=document.getElementById('sidebarOverlay'),sidebarClose=document.getElementById('sidebarClose');function toggleSidebar(){sidebar.classList.toggle('open'),sidebarOverlay.classList.toggle('open')}menuToggle.addEventListener('click',toggleSidebar),sidebarClose.addEventListener('click',toggleSidebar),sidebarOverlay.addEventListener('click',toggleSidebar);
+        const themeToggle=document.getElementById('themeToggle');let isDark=!0;themeToggle.addEventListener('click',function(){isDark=!isDark,this.classList.toggle('bx-moon'),this.classList.toggle('bx-sun'),isDark?(document.documentElement.style.setProperty('--bg-primary','#0f0e17'),document.documentElement.style.setProperty('--bg-secondary','#1a1a2e'),document.documentElement.style.setProperty('--bg-card','#16213e'),document.documentElement.style.setProperty('--text-primary','#fffffe'),document.documentElement.style.setProperty('--text-secondary','#a7a9be'),this.style.color='#fffffe'):(document.documentElement.style.setProperty('--bg-primary','#f5f0eb'),document.documentElement.style.setProperty('--bg-secondary','#ffffff'),document.documentElement.style.setProperty('--bg-card','#ffffff'),document.documentElement.style.setProperty('--text-primary','#0f0e17'),document.documentElement.style.setProperty('--text-secondary','#4a4a5a'),this.style.color='#0f0e17')});
+        window.addEventListener('scroll',function(){document.getElementById('header').classList.toggle('scrolled',window.scrollY>50)});
+        document.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){const n=document.querySelector('.lesson-nav .next');n&&(window.location.href=n.href)}else if(e.key==='ArrowLeft'){const p=document.querySelector('.lesson-nav .prev');p&&(window.location.href=p.href)}});
+        console.log('📖 EL PROFESSOR - Day 8 loaded!');
+    </script>
+</body>
+</html>
